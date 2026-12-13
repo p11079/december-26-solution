@@ -1,0 +1,13 @@
+dataset/
+output.csv
+code.zip
+chat_transcript.zip
+agent-trace.zip
+log.txt
+local-only/
+feature/
+.stage-package/
+__pycache__/
+*/__pycache__/
+.venv/
+.env
