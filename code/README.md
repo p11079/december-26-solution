@@ -11,5 +11,3 @@ completed comparison is available.
 
 The implementation is deterministic and uses no credentials or external API.
 
-See `INTERVIEW_GUIDE.md` for the architecture, tradeoffs, reproducibility
-commands, and likely AI Interview questions.
